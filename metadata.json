@@ -1,0 +1,7 @@
+{
+  "uuid": "caps-hint@GuilhermmeDev.github.io",
+  "name": "Caps Hint",
+  "description": "Shows a small Caps Lock pill under the text caret while Caps Lock is on",
+  "shell-version": ["50", "51"],
+  "url": "https://github.com/GuilhermmeDev/caps-hint"
+}
