@@ -1,8 +1,12 @@
-# Caps Hint
+<p align="center">
+  <img src="icon.png" alt="Caps Hint icon" width="128">
+</p>
 
-A GNOME Shell extension that shows a small Caps Lock pill right under the text caret while Caps Lock is on.
+<h1 align="center">Caps Hint</h1>
 
-![Caps Hint showing the Caps Lock pill under the caret](screenshot.png)
+<p align="center">A GNOME Shell extension that shows a small Caps Lock pill right under the text caret while Caps Lock is on.</p>
+
+![Caps Hint showing the Caps Lock pill under the caret](preview.png)
 
 The pill shows up when Caps Lock is on and a text field has focus, follows the caret, and hides once you keep typing. Turning Caps Lock off hides it at once.
 
